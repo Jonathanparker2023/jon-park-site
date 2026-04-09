@@ -592,6 +592,7 @@ a { color: inherit; text-decoration: none; }
   border: 1px solid currentColor;
 }
 .badge-active { color: var(--color-gold-dark); border-color: var(--color-gold); }
+.badge-complete { color: #2a7d4f; border-color: #2a7d4f; }
 .badge-concept { color: var(--color-text-muted); }
 .projects-cta-card {
   max-width: var(--content-default);
@@ -684,9 +685,10 @@ a { color: inherit; text-decoration: none; }
 /* ─── INVESTING ──────────────────────────────────────── */
 .investing-section {
   position: relative;
-  background: var(--color-dark);
+  background: var(--color-bg);
   padding: clamp(var(--space-16), 8vw, var(--space-32)) var(--space-16);
   overflow: hidden;
+  border-top: 1px solid var(--color-border);
 }
 .investing-bg-text {
   position: absolute;
@@ -696,7 +698,7 @@ a { color: inherit; text-decoration: none; }
   font-family: var(--font-display);
   font-size: clamp(120px, 20vw, 280px);
   font-weight: 700;
-  color: rgba(245, 240, 232, 0.03);
+  color: rgba(26, 26, 24, 0.04);
   white-space: nowrap;
   pointer-events: none;
   user-select: none;
@@ -714,12 +716,13 @@ a { color: inherit; text-decoration: none; }
 }
 .investing-body {
   font-size: var(--text-base);
-  color: rgba(245, 240, 232, 0.75);
+  color: var(--color-text);
   line-height: 1.75;
   margin-bottom: var(--space-5);
   max-width: 52ch;
 }
-.investing-section .section-heading { color: #f5f0e8; }
+.investing-section .section-heading { color: var(--color-text); }
+.investing-heading-dark { color: var(--color-text) !important; }
 .investing-timeline { padding-left: var(--space-4); }
 .timeline-item {
   display: flex;
@@ -734,7 +737,7 @@ a { color: inherit; text-decoration: none; }
   top: 20px;
   bottom: -var(--space-8);
   width: 1px;
-  background: rgba(245, 240, 232, 0.1);
+  background: var(--color-border);
   height: calc(100% + var(--space-8));
 }
 .timeline-item:last-child::before { display: none; }
@@ -742,7 +745,7 @@ a { color: inherit; text-decoration: none; }
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  border: 1.5px solid rgba(245, 240, 232, 0.25);
+  border: 1.5px solid var(--color-border);
   flex-shrink: 0;
   margin-top: 3px;
   background: transparent;
@@ -761,7 +764,7 @@ a { color: inherit; text-decoration: none; }
 }
 .timeline-text {
   font-size: var(--text-sm);
-  color: rgba(245, 240, 232, 0.6);
+  color: var(--color-text-muted);
   line-height: 1.6;
 }
 
