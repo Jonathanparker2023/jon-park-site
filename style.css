@@ -422,6 +422,9 @@ a { color: inherit; text-decoration: none; }
   text-transform: uppercase;
   color: rgba(245, 240, 232, 0.5);
 }
+.gold-static {
+  color: var(--color-gold);
+}
 .stat-divider {
   width: 1px;
   height: 60px;
